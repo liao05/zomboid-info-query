@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+/tools/
+/data/*
+!/data/translations/
+/data/translations/*
+!/data/translations/items_zh_cn.json
+!/data/translations/recipes_zh_cn.json
+!/data/translations/recovered_ids_zh_cn.json
+!/data/translations/translation_risks.json
+/logs/
+/metadata/
+/tmp/
+/build/
+/dist/
+/settings.json

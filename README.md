@@ -8,7 +8,7 @@
 
 ## 下载并使用 Windows 压缩包
 
-1. 打开 [Releases 最新版本](https://github.com/liao05/zomboid-info-query-public/releases/latest)，下载 Windows ZIP。
+1. 打开 [Releases 最新版本](https://github.com/liao05/zomboid-info-query/releases/latest)，下载 Windows ZIP。
 2. 将 ZIP 完整解压到普通文件夹；必须保留 EXE 旁的 `_internal` 文件夹。
 3. 双击 `僵毁信息查询.exe`。
 4. 首次使用时选择 `ProjectZomboid` 游戏根目录，保持“自动查找常用 MOD 目录”选中。

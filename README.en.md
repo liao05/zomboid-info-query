@@ -8,7 +8,7 @@ This project is not affiliated with the game developer. It does not launch the g
 
 ## Download and use the Windows ZIP
 
-1. Open [the latest Release](https://github.com/liao05/zomboid-info-query-public/releases/latest) and download the Windows ZIP.
+1. Open [the latest Release](https://github.com/liao05/zomboid-info-query/releases/latest) and download the Windows ZIP.
 2. Extract the ZIP completely into a normal folder. Keep the `_internal` folder next to the executable.
 3. Double-click `僵毁信息查询.exe`.
 4. On first launch, select the `ProjectZomboid` game directory and leave “自动查找常用 MOD 目录” enabled.

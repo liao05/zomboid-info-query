@@ -1,15 +1,18 @@
 # 僵毁信息查询
 
+[简体中文](README.md) | [English](README.en.md)
+
 一个使用 Tkinter、SQLite 和 Python 的 Project Zomboid 本地只读查询工具。选择游戏根目录后，它读取原版脚本，并按需发现同一 Steam 库的创意工坊 MOD 与当前 Windows 用户的本地 MOD，提供配方、物品用途和种植信息查询。
 
 项目与游戏官方无隶属关系。工具不启动游戏、不连接游戏进程、不修改游戏、MOD 或存档，也不下载任何内容。
 
-## 使用 Windows 发行包
+## 下载并使用 Windows 压缩包
 
-1. 从 Releases 下载 ZIP，并完整解压到普通文件夹；必须保留 EXE 旁的 `_internal` 文件夹。
-2. 双击 `僵毁信息查询.exe`。
-3. 首次使用时选择 `ProjectZomboid` 游戏根目录，保持“自动查找常用 MOD 目录”选中。
-4. 点击“保存并自动扫描”，完成后即可查询。
+1. 打开 [Releases 最新版本](https://github.com/liao05/zomboid-info-query-public/releases/latest)，下载 ZIP 和对应的 `.sha256` 校验文件。
+2. （可选）用 SHA-256 校验文件验证 ZIP 完整性，然后将 ZIP 完整解压到普通文件夹；必须保留 EXE 旁的 `_internal` 文件夹。
+3. 双击 `僵毁信息查询.exe`。
+4. 首次使用时选择 `ProjectZomboid` 游戏根目录，保持“自动查找常用 MOD 目录”选中。
+5. 点击“保存并自动扫描”，完成后即可查询。
 
 游戏目录应包含 `media/scripts`。自动发现只检查游戏所在 Steam 库的 `steamapps/workshop/content/108600` 和当前用户的 `Zomboid/mods`，不会遍历其他磁盘。其他 Steam 库或自定义目录可以在设置中添加。数据、设置和日志保存在 `%LOCALAPPDATA%\ZomboidInfoQuery`。
 

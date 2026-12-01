@@ -14,7 +14,7 @@ This project is not affiliated with the game developer. It does not launch the g
 4. On first launch, select the `ProjectZomboid` game directory and leave “自动查找常用 MOD 目录” enabled.
 5. Click “保存并自动扫描” to scan, then start querying.
 
-The game directory must contain `media/scripts`. Automatic discovery checks only `steamapps/workshop/content/108600` in the Steam library containing the game and the current user's `Zomboid/mods`; it does not scan other drives. Additional Steam libraries or custom directories can be added in settings. Data, settings, and logs are stored in `%LOCALAPPDATA%\\ZomboidInfoQuery`.
+The game directory must contain `media/scripts`. Automatic discovery checks only `steamapps/workshop/content/108600` in the Steam library containing the game and the current user's `Zomboid/mods`; it does not scan other drives. Additional Steam libraries or custom directories can be added in settings. Data, settings, and logs are stored in `%LOCALAPPDATA%\ZomboidInfoQuery`.
 
 The release package targets 64-bit Windows 10/11, requires no installation, and includes its Python runtime. The executable is unsigned. Initial scan time depends on the amount of game and mod data on the computer.
 
@@ -47,9 +47,9 @@ Create an isolated build environment with Windows x64 Python:
 
 ```text
 py -3 -m venv tools/packaging-venv
-tools\\packaging-venv\\Scripts\\python.exe -m pip install -r packaging/requirements-build.txt
-tools\\packaging-venv\\Scripts\\python.exe scripts/build_windows.py
-tools\\packaging-venv\\Scripts\\python.exe scripts/test_windows_package.py
+tools\packaging-venv\Scripts\python.exe -m pip install -r packaging/requirements-build.txt
+tools\packaging-venv\Scripts\python.exe scripts/build_windows.py
+tools\packaging-venv\Scripts\python.exe scripts/test_windows_package.py
 ```
 
 The build script creates the offline manual, folder distribution, ZIP, build manifest, and runtime license texts. Building requires Windows x64; source fixture tests do not require a local game cache.

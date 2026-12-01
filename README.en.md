@@ -8,8 +8,8 @@ This project is not affiliated with the game developer. It does not launch the g
 
 ## Download and use the Windows ZIP
 
-1. Open [the latest Release](https://github.com/liao05/zomboid-info-query-public/releases/latest) and download the ZIP together with its `.sha256` checksum file.
-2. Optionally verify the ZIP with SHA-256, then extract it completely into a normal folder. Keep the `_internal` folder next to the executable.
+1. Open [the latest Release](https://github.com/liao05/zomboid-info-query-public/releases/latest) and download the Windows ZIP.
+2. Extract the ZIP completely into a normal folder. Keep the `_internal` folder next to the executable.
 3. Double-click `僵毁信息查询.exe`.
 4. On first launch, select the `ProjectZomboid` game directory and leave “自动查找常用 MOD 目录” enabled.
 5. Click “保存并自动扫描” to scan, then start querying.
@@ -52,7 +52,7 @@ tools\\packaging-venv\\Scripts\\python.exe scripts/build_windows.py
 tools\\packaging-venv\\Scripts\\python.exe scripts/test_windows_package.py
 ```
 
-The build script creates the offline manual, folder distribution, ZIP, SHA-256 checksum, build manifest, and runtime license texts. Building requires Windows x64; source fixture tests do not require a local game cache.
+The build script creates the offline manual, folder distribution, ZIP, build manifest, and runtime license texts. Building requires Windows x64; source fixture tests do not require a local game cache.
 
 ## Verification
 

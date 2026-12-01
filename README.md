@@ -8,15 +8,15 @@
 
 ## 下载并使用 Windows 压缩包
 
-1. 打开 [Releases 最新版本](https://github.com/liao05/zomboid-info-query-public/releases/latest)，下载 ZIP 和对应的 `.sha256` 校验文件。
-2. （可选）用 SHA-256 校验文件验证 ZIP 完整性，然后将 ZIP 完整解压到普通文件夹；必须保留 EXE 旁的 `_internal` 文件夹。
+1. 打开 [Releases 最新版本](https://github.com/liao05/zomboid-info-query-public/releases/latest)，下载 Windows ZIP。
+2. 将 ZIP 完整解压到普通文件夹；必须保留 EXE 旁的 `_internal` 文件夹。
 3. 双击 `僵毁信息查询.exe`。
 4. 首次使用时选择 `ProjectZomboid` 游戏根目录，保持“自动查找常用 MOD 目录”选中。
 5. 点击“保存并自动扫描”，完成后即可查询。
 
 游戏目录应包含 `media/scripts`。自动发现只检查游戏所在 Steam 库的 `steamapps/workshop/content/108600` 和当前用户的 `Zomboid/mods`，不会遍历其他磁盘。其他 Steam 库或自定义目录可以在设置中添加。数据、设置和日志保存在 `%LOCALAPPDATA%\ZomboidInfoQuery`。
 
-发行包面向 Windows 10/11 64 位，免安装且自带 Python 运行环境。发行包未签名；发布时会同时提供 ZIP 的 SHA-256 校验文件。首次扫描耗时取决于本机游戏和 MOD 文件数量。
+发行包面向 Windows 10/11 64 位，免安装且自带 Python 运行环境。发行包未签名；首次扫描耗时取决于本机游戏和 MOD 文件数量。
 
 完整操作步骤见[操作手册](docs/操作手册.md)，离线 HTML 版本可由构建脚本生成。
 
@@ -52,7 +52,7 @@ tools\packaging-venv\Scripts\python.exe scripts/build_windows.py
 tools\packaging-venv\Scripts\python.exe scripts/test_windows_package.py
 ```
 
-构建脚本会生成离线手册、文件夹发行包、ZIP、SHA-256 校验文件、构建清单和运行时许可文本。构建需要 Windows x64；源码单元测试不要求本机拥有游戏缓存。
+构建脚本会生成离线手册、文件夹发行包、ZIP、构建清单和运行时许可文本。构建需要 Windows x64；源码单元测试不要求本机拥有游戏缓存。
 
 ## 验证
 
